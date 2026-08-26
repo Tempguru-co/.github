@@ -1,10 +1,9 @@
 ## TempGuru
 
-Event staffing across the US and Canada. One vendor, 300+ markets, W-2 partner agencies, one invoice.
+Event staffing across 300+ markets in the US and Canada. One TempGuru vendor relationship. One contract. Invoicing consolidated by city and week.
 
-TempGuru runs a managed event staffing network: organizers order staff (ushers, registration,
-bartenders, brand ambassadors, concessions, and 12 more roles) and contracted local partner
-agencies employ the crews on W-2 with insurance in place.
+TempGuru coordinates accepted event staffing orders through contracted local partner agencies. For US orders, the assigned partner agency employs and pays the workers it supplies as W-2 employees. For Canadian orders, workers are employed locally by the assigned partner agency under applicable Canadian employment and payroll rules. The city, roles, dates, scope, rates, and local capacity are confirmed for each order.
+
 
 **For event organizers**
 
